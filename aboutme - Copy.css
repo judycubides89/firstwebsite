@@ -1,0 +1,67 @@
+ body {
+      background-color:cornflowerblue;
+      font-family: sans-serif;
+      margin-left: 0%;
+      margin-right: 0%;
+      text-align: center;
+    }
+    #blog {background-color:white;
+      line-height:1.5em;
+      margin: 51px;
+      padding:1px;
+      
+
+}
+
+    p, ul {
+
+      color:black;
+      margin:27px;
+      background-color: white;
+      margin:30px;
+      font-size: 20;
+      text-align:center;
+      line-height:1.6em;
+    
+}
+
+    h1{
+      color: cyan;
+      font-family: impact ;
+     font-style: normal;
+      font-size: 50px;
+      border: 5px solid darkviolet;
+      padding:25px;
+      background-color:fuchsia;
+      border-radius:20px;
+      margin:27px;
+     
+    }
+    h2 {
+      color:yellow;
+      text-shadow:
+      
+    }
+   nav ul { 
+      list-style-type: none;
+      margin: 0;
+      padding: 0; 
+    background-color: cornflowerblue;
+    
+}
+   nav a { 
+      background-color:yellow;  
+      padding: 0px 15px;
+     text-decoration: none;  
+     color:fuchsia;
+    border:orange solid 2px;
+    border-radius:10px; 
+}
+#new {background-color:white; 
+      line-height:1.8em; 
+      margin:69px; 
+      padding:60px; 
+      border-radius: 31px; 
+      font-weight: bolder; 
+  
+}

@@ -1,0 +1,107 @@
+ body {
+      background-color:cornflowerblue;
+      font-family: sans-serif;
+      margin: 33px;
+      text-align: center;
+     
+    }
+    #mainb {background-color:darkblue;
+     padding:18px;
+     margin: opx 319px 10px 10px;
+  
+}
+#sidebar {
+        width:280px;
+        float: right;
+        padding:15px;
+        margin: -121px 24px 39px 26px;
+        background-color:
+ 
+}
+ nav ul {
+      list-style-type: none;
+      margin:auto;
+      padding:0; 
+     font-weight:bold;
+     background-color:darkblue;
+}
+  
+   nav a { 
+      background-color:yellow;  
+      padding: 0px 15px;
+     text-decoration: none;  
+     color:fuchsia;
+    border:orange solid 2px;
+    border-radius:10px; 
+}
+    p, ul {
+
+      color:yellow;
+      background-color: darkviolet;
+      margin:0px 594px -23px 201px;
+      font-size: 20;
+      text-align:center;
+      line-height:2.6em;
+      list-style-position: inside;
+      padding: 19px;
+      border-radius:20px;
+      
+}
+  #pledge {
+      color:cyan;
+      background-color:fuchsia;
+    font-weight:bold;
+    font-size:17px;
+    border: 5px solid darkviolet;
+    margin: 103px -4px 2px -89px;
+     } 
+#form {color:darkviolet;
+      background-color:cyan;
+    font-weight:bold;
+    font-size:16px;
+    border: 5px solid darkviolet;
+    margin: 1px -4px 2px -89px;
+ 
+}
+#adoptbutton{ margin:10px; 
+      margin-left: 22px; 
+      display: inline; 
+      padding:10px; 
+      border-radius:20px;
+      border: 3px solid orange;
+      color:fuchsia; 
+      background-color: greenyellow;
+
+}
+
+#conservation {background-color: cyan;
+            margin:35px 661px -72px 276px;
+            font-size: 20;
+            text-align:center;
+            line-height:2.6em;
+            list-style-position: inside;
+            padding: 19px;
+            color:fuchsia;
+            font-weight:bold;
+            border: 5px solid darkviolet;
+            text-decoration:underline;
+  
+}
+
+    h1{
+      color: cyan;
+      font-family: impact ;
+     font-style: normal;
+      font-size: 50px;
+      border: 5px solid darkviolet;
+      padding:25px;
+      background-color:fuchsia;
+      border-radius:20px;
+      margin:27px;
+     
+    }
+    h2 {
+      color:greenyellow;
+      text-shadow:
+       margin:auto;
+}
